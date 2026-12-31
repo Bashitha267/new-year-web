@@ -34,7 +34,7 @@ button,a{-webkit-tap-highlight-color:transparent}
 #stem h3{margin:0 0 14px;font:400 27px/1.15 var(--script);color:var(--gold)}
 #stem time{display:block;margin:-8px 0 12px;color:var(--blush);font-size:16px}
 .set{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.set .cell:first-child,.set.wide .cell{grid-column:1/-1}
+.cell.large{grid-column:1/-1}
 #stem button{display:block;width:100%;padding:0;border:0;border-radius:6px;overflow:hidden;background:#3b0f2e;cursor:zoom-in;box-shadow:0 14px 40px #0008}
 #stem img{display:block;width:100%;height:auto}
 #stem p{margin-top:12px;max-width:34em}

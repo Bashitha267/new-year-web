@@ -29,19 +29,21 @@
   // Memories
   const bloom = `<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 25C10 20 5 28 3 36c9 1 17-2 21-11z" fill="#2f7d55"/><circle cx="24" cy="22" r="14" fill="#c9116b"/><path d="M11 20c2-10 22-13 26 0-4 11-22 12-26 0z" fill="#ff4fa3"/><path d="M16 20c1-7 14-8 16 0-2 7-14 7-16 0z" fill="#c9116b"/><path d="M20 20c1-4 8-4 9 0-1 4-8 4-9 0z" fill="#ffa3cd"/></svg>`;
   const all = memories.flatMap(m => m.photos.map(name => ({ m, name })));
-  const photo = ({ m, name }) => el('img', { width: m.wide ? 1300 : 1125, height: m.wide ? 975 : 1500, alt: m.title, loading: 'lazy', decoding: 'async', src: `photos/${name}.jpg` });
+  const photo = ({ m, name }, small) => el('img', { width: m.wide ? 1300 : 1125, height: m.wide ? 975 : 1500, alt: m.title, loading: 'lazy', decoding: 'async', src: `photos/${small ? 'small/' : ''}${name}.jpg` });
   const viewer = $('#viewer'), track = $('#track');
   const go = (i, smooth) => track.scrollTo({ left: i * track.clientWidth, behavior: smooth && !calm ? 'smooth' : 'instant' });
   const here = () => Math.round(track.scrollLeft / track.clientWidth);
   const step = d => go(Math.min(all.length - 1, Math.max(0, here() + d)), true);
   const quote = (tag, text) => el(tag, { className: 'quote' }, ...text.split(' ').flatMap(w => [el('span', { textContent: w }), ' ']));
   memories.forEach((m, n) => {
-    const set = el('div', { className: m.wide ? 'set wide' : 'set' });
+    const set = el('div', { className: 'set' }), count = m.photos.length;
+    // An odd set leads with one large photo. Two landscape photos are stacked. The rest sit in pairs.
+    const large = k => (count % 2 && !k) || (m.wide && count < 3);
     all.forEach((p, i) => {
       if (p.m !== m) return;
-      const b = el('button', { type: 'button', ariaLabel: `${m.title}: open photo ${i + 1} of ${all.length} full screen` }, photo(p));
+      const b = el('button', { type: 'button', ariaLabel: `${m.title}: open photo ${i + 1} of ${all.length} full screen` }, photo(p, !large(m.photos.indexOf(p.name))));
       b.addEventListener('click', () => { viewer.showModal(); document.documentElement.style.overflow = 'hidden'; go(i); });
-      set.append(el('div', { className: 'cell' }, b)); track.append(el('figure', {}, photo(p), el('figcaption', {}, el('b', { textContent: m.title }), m.caption)));
+      set.append(el('div', { className: large(m.photos.indexOf(p.name)) ? 'cell large' : 'cell' }, b)); track.append(el('figure', {}, photo(p), el('figcaption', {}, el('b', { textContent: m.title }), m.caption)));
     });
     const li = el('li', {}, draw(bloom), el('h3', { textContent: m.title }), set, el('p', { textContent: m.caption }));
     if (m.date) li.querySelector('h3').after(el('time', { textContent: m.date }));

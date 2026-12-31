@@ -1,8 +1,15 @@
 // Everything personal lives in this file. Change the words and photos here.
 window.CONTENT = {
   // One entry per moment, oldest first. photos lists files in the photos folder;
-  // add wide: true for landscape pictures. date is optional, for example 'March 2026'.
+  // each needs a copy up to 620 pixels wide in photos/small too.
+  // Add wide: true for landscape pictures. date is optional, for example 'March 2026'.
   memories: [
+    { title: 'Hello, beautiful', date: '', caption: 'Look at you. Of course I’m smiling.', photos: ['5677', '5671', '5678'] },
+    { title: 'Happy Birthday, Hiru Bubs', date: '', caption: 'The sweetest thing at the table was never the cake.', photos: ['6126', '6120', '6125'] },
+    { title: 'Every side of you', date: '', caption: 'I could look at you all day.', photos: ['6142', '6155', '6161', '6162'] },
+    { title: 'Leaning on me', date: '', caption: 'Stay right there, always.', photos: ['6185'], wide: true },
+    { title: 'Holding on', date: '', caption: 'I’m not letting go either.', photos: ['6187', '6206'] },
+    { title: 'A little blurry, very happy', date: '', caption: 'We couldn’t sit still, and I love that.', photos: ['6274', '6273', '6275'], wide: true },
     { title: 'Us, in the mirror', date: '', caption: 'My favourite reflection.', photos: ['7306'] },
     { title: 'A handful of colour', date: '', caption: 'Still not as pretty as you.', photos: ['7309'] },
     { title: 'Side by side', date: '', caption: 'My favourite place to be.', photos: ['8279'] },
@@ -13,10 +20,12 @@ window.CONTENT = {
   ],
   // Lines shown large between the moments. after is the number of moments above it.
   quotes: [
-    { after: 1, text: 'Of all the places I went this year, my favourite was next to you.' },
-    { after: 3, text: 'Distance kept us apart. It never kept us from being us.' },
-    { after: 4, text: 'Every love song makes sense now.' },
-    { after: 6, text: 'If I could live one year again, I would choose this one with you.' }
+    { after: 2, text: 'You turn ordinary days into celebrations.' },
+    { after: 5, text: 'Home was never a place. It was always you.' },
+    { after: 7, text: 'Of all the places I went this year, my favourite was next to you.' },
+    { after: 9, text: 'Distance kept us apart. It never kept us from being us.' },
+    { after: 10, text: 'Every love song makes sense now.' },
+    { after: 12, text: 'If I could live one year again, I would choose this one with you.' }
   ],
   // Shown just before the letter.
   lastQuote: 'Twelve months, one heart, and it has been yours all along.',
