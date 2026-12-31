@@ -14,7 +14,7 @@ window.CONTENT = {
   // Lines shown large between the moments. after is the number of moments above it.
   quotes: [
     { after: 1, text: 'Of all the places I went this year, my favourite was next to you.' },
-    { after: 3, text: 'You are my best hello and my hardest goodbye.' },
+    { after: 3, text: 'Distance kept us apart. It never kept us from being us.' },
     { after: 4, text: 'Every love song makes sense now.' },
     { after: 6, text: 'If I could live one year again, I would choose this one with you.' }
   ],
@@ -23,10 +23,10 @@ window.CONTENT = {
   letter: {
     greeting: 'My dearest Hiruni,',
     paragraphs: [
-      'Another year is ending, and the best part of it was you.',
-      'Thank you for every ordinary day you made feel special, for your patience, and for the way you make me smile without even trying.',
-      'I don’t know everything 2027 will bring. I only know who I want beside me when it comes.',
-      'Happy New Year, my love.'
+      'Thank you for staying with me. Through every call, every goodbye and every mile between us, you stayed, and that means more to me than I can ever say.',
+      'Long distance was never easy, but you were always worth it.',
+      'This new year, we finally end the distance. No more counting the days until I see you. We can be close, and hold hands, and …… you know the rest.',
+      'Cheers to this year, and to us. Happy New Year, my love.'
     ],
     signature: 'Nimesh'
   }
