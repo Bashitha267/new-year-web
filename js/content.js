@@ -21,10 +21,13 @@ window.CONTENT = {
   // Lines shown large between the moments. after is the number of moments above it.
   quotes: [
     { after: 2, text: 'You turn ordinary days into celebrations.' },
+    { after: 3, text: 'I love you, Hiru Bubs ❤️' },
     { after: 5, text: 'Home was never a place. It was always you.' },
     { after: 7, text: 'Of all the places I went this year, my favourite was next to you.' },
+    { after: 8, text: 'Miss you less, hold you more. That’s the plan, Hiru Bubs ❤️' },
     { after: 9, text: 'Distance kept us apart. It never kept us from being us.' },
     { after: 10, text: 'Every love song makes sense now.' },
+    { after: 11, text: 'My today, my tomorrow, my Hiru Bubs ❤️' },
     { after: 12, text: 'If I could live one year again, I would choose this one with you.' }
   ],
   // Shown just before the letter.

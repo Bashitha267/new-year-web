@@ -69,6 +69,7 @@ button,a{-webkit-tap-highlight-color:transparent}
 #end{position:absolute;inset:auto 16px clamp(18px,3.500svh,36px);text-align:center;opacity:0;transition:opacity 1.600s;visibility:hidden}
 #end.on{opacity:1;visibility:visible}
 #end p{font:400 clamp(30px,8.500vw,46px)/1.2 var(--script)}
+#end .love{font-size:clamp(25px,7vw,36px);color:var(--gold)}
 #end svg{width:.8em;height:.8em;fill:var(--pink);vertical-align:-.06em}
 #end button{margin-top:8px;min-height:44px;padding:0 20px;border:1px solid #ffd3e466;border-radius:99px;background:#0c040ecc;color:var(--blush);font:inherit;font-size:16px;cursor:pointer}
 
