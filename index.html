@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Nimesh &amp; Hiruni</title>
+<meta name="claude:search" content="A romantic New Year page for a couple. A glowing pink rose opens into a bouquet, a clock counts down to 2027, photos run down a rose stem, a letter types itself, and fireworks write Happy New Year over a night city. Love letter website, New Year wish, memories timeline.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0c030a">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500&family=Oleo+Script:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="hero">
+  <canvas id="rose" role="img" aria-label="A glowing pink rose opening into a bouquet with a cream ribbon and a tag that says for you"></canvas>
+  <h1>Nimesh <span>&amp;</span> Hiruni</h1>
+  <p>Real flowers fade. These are yours to keep.</p>
+</header>
+<main>
+  <section id="countdown">
+    <div id="before">
+      <h2>Almost our new year</h2>
+      <svg id="clock" viewBox="-110 -110 220 220" role="img" aria-label="Clock showing the time in Sri Lanka"></svg>
+      <div id="digits" role="timer"></div>
+      <p>until 2027 in Sri Lanka</p>
+    </div>
+    <div id="after" hidden>
+      <h2>Happy New Year, Hiruni</h2>
+      <p>It’s 2027, and I still choose you.</p>
+      <a href="#finale">See the fireworks</a>
+    </div>
+  </section>
+  <section id="memories">
+    <h2>Our year in memories</h2>
+    <ol id="stem"></ol>
+  </section>
+  <section id="letter">
+    <article id="paper"></article>
+  </section>
+</main>
+<footer id="finale">
+  <canvas id="sky" role="img" aria-label="Fireworks over a city at night: a heart, a clock striking twelve, then Happy New Year 2027 in gold sparks"></canvas>
+  <div id="end"><p>Yours, forever <svg viewBox="0 0 24 22" role="img" aria-label="heart"><path d="M12 21C5 15.500 1 11.500 1 7a6 6 0 0 1 11-3.300A6 6 0 0 1 23 7c0 4.500-4 8.500-11 14z"/></svg></p><button id="again" type="button">Play again</button></div>
+</footer>
+<dialog id="viewer" aria-label="Photo viewer">
+  <div id="track"></div>
+  <button id="close" type="button" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  <button id="prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8"/></svg></button>
+  <button id="next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24"><path d="M9 4l8 8-8 8"/></svg></button>
+</dialog>
+<script src="js/content.js"></script>
+<script src="js/glow.js"></script>
+<script src="js/rose.js"></script>
+<script src="js/fireworks.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
